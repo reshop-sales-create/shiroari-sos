@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シロアリSOS｜1,280円（税込）〜・無料調査・24時間365日対応・全国対応</title>
+  <meta name="description" content="シロアリの不安をすぐに解消！1,280円（税込）〜の明確料金、24時間365日対応、全国対応。まずは無料調査をお申し込みください。">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue: #0181fe;
+      --blue-light: #67b3ff;
+      --blue-dark: #0060c0;
+      --orange: #fd9841;
+      --orange-dark: #e07820;
+      --text: #333333;
+      --white: #ffffff;
+      --gray-bg: #f5f7fa;
+      --gray-border: #e0e4ea;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 30px;
+      --shadow: rgba(0,0,0,0.15) 0 2px 12px 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: メイリオ, Meiryo, 'Hiragino Kaku Gothic Pro', 'ヒラギノ角ゴ Pro W3', sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--text);
+      background: var(--white);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    /* ===== STICKY HEADER ===== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--blue-dark);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    }
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .header-logo img { height: 44px; width: auto; }
+    .header-cta { display: flex; align-items: center; gap: 12px; }
+    .header-tel {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      color: var(--white);
+    }
+    .header-tel-label { font-size: 11px; opacity: 0.85; }
+    .header-tel-num {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--orange);
+    }
+    .btn-header {
+      background: var(--orange);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: var(--radius-lg);
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .btn-header:hover { background: var(--orange-dark); }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 60%, var(--blue-light) 100%);
+      color: var(--white);
+      padding: 56px 20px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; max-width: 860px; margin: 0 auto; }
+    .hero-badge {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 18px;
+      border-radius: var(--radius-lg);
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+    .hero-title {
+      font-size: clamp(26px, 5vw, 46px);
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 16px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    .hero-title em {
+      color: var(--orange);
+      font-style: normal;
+    }
+    .hero-sub {
+      font-size: clamp(14px, 2.5vw, 18px);
+      opacity: 0.92;
+      margin-bottom: 32px;
+    }
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+    .hero-tag {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: var(--radius-lg);
+      padding: 6px 16px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .hero-cta-wrap { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 18px;
+      font-weight: 700;
+      padding: 18px 40px;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 4px 20px rgba(253,152,65,0.5);
+      transition: transform 0.15s, box-shadow 0.15s, background 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(253,152,65,0.55); background: var(--orange-dark); }
+    .btn-primary:active { transform: translateY(0); }
+    .hero-tel-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--white);
+    }
+    .hero-tel-link-num {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--orange);
+    }
+    .hero-tel-hours { font-size: 12px; opacity: 0.8; }
+
+    /* ===== TRUST BAR ===== */
+    .trust-bar {
+      background: var(--gray-bg);
+      border-bottom: 1px solid var(--gray-border);
+      padding: 20px;
+    }
+    .trust-bar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px 40px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--blue-dark);
+    }
+    .trust-icon {
+      width: 32px;
+      height: 32px;
+      background: var(--blue);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .trust-icon svg { width: 16px; height: 16px; fill: var(--white); }
+
+    /* ===== SECTION BASE ===== */
+    section { padding: 60px 20px; }
+    .section-inner { max-width: 1000px; margin: 0 auto; }
+    .section-title {
+      text-align: center;
+      font-size: clamp(20px, 3.5vw, 30px);
+      font-weight: 700;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+    .section-title span { color: var(--blue); }
+    .section-desc { text-align: center; color: #666; margin-bottom: 40px; font-size: 15px; }
+    .label-badge {
+      display: inline-block;
+      background: var(--blue);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 14px;
+      border-radius: var(--radius-lg);
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ===== PROBLEM SECTION ===== */
+    .problem { background: var(--white); }
+    .problem-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .problem-item {
+      background: var(--gray-bg);
+      border: 2px solid var(--gray-border);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .problem-item:hover { border-color: var(--blue); box-shadow: var(--shadow); }
+    .problem-check {
+      width: 24px;
+      height: 24px;
+      background: var(--blue);
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .problem-check::after { content: '✓'; color: white; font-size: 13px; font-weight: 700; }
+    .problem-cta-wrap { text-align: center; margin-top: 40px; }
+    .problem-cta-note { font-size: 13px; color: #888; margin-top: 10px; }
+
+    /* ===== REASONS ===== */
+    .reasons { background: var(--gray-bg); }
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .reason-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      position: relative;
+      transition: transform 0.2s;
+    }
+    .reason-card:hover { transform: translateY(-4px); }
+    .reason-num {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--blue);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 16px;
+      border-radius: var(--radius-lg);
+      letter-spacing: 1px;
+    }
+    .reason-icon {
+      font-size: 44px;
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+    .reason-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--blue-dark);
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+    .reason-desc { font-size: 14px; color: #555; line-height: 1.7; }
+    .reason-highlight {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    /* ===== PRICE ===== */
+    .price { background: var(--white); }
+    .price-box {
+      max-width: 680px;
+      margin: 0 auto;
+      border: 3px solid var(--blue);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .price-box-head {
+      background: var(--blue);
+      color: var(--white);
+      text-align: center;
+      padding: 20px;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .price-box-body { padding: 32px 28px; }
+    .price-main {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 6px;
+    }
+    .price-num {
+      text-align: center;
+      font-size: clamp(40px, 8vw, 64px);
+      font-weight: 700;
+      color: var(--blue-dark);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+    .price-num span { font-size: 60%; color: #555; }
+    .price-note { text-align: center; font-size: 13px; color: #888; margin-bottom: 28px; }
+    .price-includes {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .price-include-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+    }
+    .price-include-item::before {
+      content: '✓';
+      width: 22px;
+      height: 22px;
+      background: var(--blue);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .price-free-badge {
+      background: linear-gradient(135deg, #fd9841, #e07820);
+      color: var(--white);
+      text-align: center;
+      font-size: 20px;
+      font-weight: 700;
+      padding: 16px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* ===== FLOW ===== */
+    .flow { background: var(--gray-bg); }
+    .flow-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .flow-step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      position: relative;
+    }
+    .flow-step:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      left: 24px;
+      top: 52px;
+      bottom: -20px;
+      width: 2px;
+      background: var(--blue-light);
+    }
+    .flow-step-num {
+      width: 48px;
+      height: 48px;
+      background: var(--blue);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 700;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+    .flow-step-content {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      flex: 1;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+    .flow-step-title { font-size: 16px; font-weight: 700; color: var(--blue-dark); margin-bottom: 4px; }
+    .flow-step-desc { font-size: 14px; color: #555; }
+
+    /* ===== VOICE ===== */
+    .voice { background: var(--white); }
+    .voice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .voice-card {
+      background: var(--gray-bg);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      border-left: 4px solid var(--blue);
+      position: relative;
+    }
+    .voice-stars { color: var(--orange); font-size: 18px; margin-bottom: 8px; letter-spacing: 2px; }
+    .voice-text { font-size: 14px; line-height: 1.8; margin-bottom: 12px; color: #444; }
+    .voice-author { font-size: 13px; color: #888; text-align: right; }
+
+    /* ===== FAQ ===== */
+    .faq { background: var(--gray-bg); }
+    .faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--gray-border);
+      overflow: hidden;
+    }
+    .faq-q {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 20px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 15px;
+      user-select: none;
+      transition: background 0.15s;
+    }
+    .faq-q:hover { background: var(--gray-bg); }
+    .faq-q-icon {
+      width: 28px;
+      height: 28px;
+      background: var(--blue);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .faq-arrow {
+      margin-left: auto;
+      font-size: 12px;
+      color: var(--blue);
+      transition: transform 0.25s;
+      flex-shrink: 0;
+    }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+    .faq-a {
+      display: none;
+      padding: 0 20px 18px 60px;
+      font-size: 14px;
+      color: #555;
+      line-height: 1.8;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* ===== FINAL CTA ===== */
+    .final-cta {
+      background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+      color: var(--white);
+      text-align: center;
+      padding: 64px 20px;
+    }
+    .final-cta-title {
+      font-size: clamp(22px, 4vw, 36px);
+      font-weight: 700;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+    .final-cta-title em { color: var(--orange); font-style: normal; }
+    .final-cta-sub { font-size: 15px; opacity: 0.88; margin-bottom: 36px; }
+    .final-cta-btns {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .btn-tel {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      background: var(--white);
+      color: var(--blue-dark);
+      padding: 14px 32px;
+      border-radius: var(--radius-lg);
+      font-weight: 700;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+      transition: transform 0.15s;
+    }
+    .btn-tel:hover { transform: translateY(-2px); }
+    .btn-tel-label { font-size: 12px; color: #666; }
+    .btn-tel-num { font-size: 26px; color: var(--blue); letter-spacing: 1px; }
+    .final-cta-hours { font-size: 13px; opacity: 0.75; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #1a2332;
+      color: rgba(255,255,255,0.7);
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 13px;
+    }
+    footer a { color: rgba(255,255,255,0.5); }
+
+    /* ===== FLOATING CTA (mobile) ===== */
+    .floating-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 99;
+      background: var(--orange);
+      color: var(--white);
+      text-align: center;
+      padding: 12px 20px;
+      box-shadow: 0 -2px 12px rgba(0,0,0,0.2);
+    }
+    .floating-cta-label { font-size: 11px; opacity: 0.85; }
+    .floating-cta-num { font-size: 24px; font-weight: 700; letter-spacing: 1px; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 640px) {
+      section { padding: 48px 16px; }
+      .header-inner { padding: 8px 16px; }
+      .header-tel-num { font-size: 18px; }
+      .btn-header { font-size: 12px; padding: 8px 12px; }
+      .hero { padding: 40px 16px 36px; }
+      .hero-tel-link-num { font-size: 24px; }
+      .final-cta-btns { flex-direction: column; align-items: center; }
+      .floating-cta { display: block; }
+      body { padding-bottom: 70px; }
+      .flow-step:not(:last-child)::after { left: 23px; }
+      .price-box-body { padding: 24px 20px; }
+      .faq-a { padding-left: 20px; }
+    }
+
+    @media (max-width: 480px) {
+      .trust-bar-inner { gap: 14px 24px; }
+      .reason-card { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-inner">
+    <div class="header-logo">
+      <a href="#top">
+        <img src="https://s3-ap-northeast-1.amazonaws.com/iacc-cms-prod/uploads/image/image/39974/Frame_103.png"
+             alt="シロアリSOS" height="44">
+      </a>
+    </div>
+    <div class="header-cta">
+      <div class="header-tel">
+        <span class="header-tel-label">24時間365日対応</span>
+        <a href="tel:0120857166" class="header-tel-num">0120-857-166</a>
+      </div>
+      <a href="tel:0120857166" class="btn-header">今すぐ無料調査</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-badge">シロアリ被害でお困りの方へ</div>
+    <h1 class="hero-title">
+      シロアリの不安、<em>今すぐ</em>解消！<br>
+      無料調査で<em>最短即日</em>対応
+    </h1>
+    <p class="hero-sub">
+      床下のきしみ・羽アリの発生・シロアリ被害が心配な方、<br>
+      まずはお気軽にご相談ください。
+    </p>
+    <div class="hero-tags">
+      <span class="hero-tag">✓ 無料調査</span>
+      <span class="hero-tag">✓ 1,280円（税込）〜/㎡</span>
+      <span class="hero-tag">✓ 全国対応</span>
+      <span class="hero-tag">✓ 24時間365日受付</span>
+    </div>
+    <div class="hero-cta-wrap">
+      <a href="tel:0120857166" class="btn-primary">
+        📞 今すぐ無料調査を依頼する
+      </a>
+      <a href="tel:0120857166" class="hero-tel-link">
+        <span class="hero-tel-link-num">0120-857-166</span>
+      </a>
+      <span class="hero-tel-hours">受付：24時間365日対応 ／ 無料でご相談いただけます</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.418 0-8-3.582-8-8s3.582-8 8-8 8 3.582 8 8-3.582 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+      </div>
+      24時間365日受付
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      全国対応
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </div>
+      無料調査・見積り
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+      </div>
+      1,280円（税込）〜/㎡
+    </div>
+  </div>
+</div>
+
+<!-- ===== PROBLEM ===== -->
+<section class="problem">
+  <div class="section-inner">
+    <div style="text-align:center; margin-bottom:12px;">
+      <span class="label-badge">こんなお悩みはありませんか？</span>
+    </div>
+    <h2 class="section-title">シロアリ被害の<span>サインを見逃さないで</span></h2>
+    <p class="section-desc">以下の症状がある場合、シロアリが原因かもしれません。放置すると建物の基礎が危険な状態になることも。</p>
+    <div class="problem-list">
+      <div class="problem-item">
+        <div class="problem-check"></div>
+        床がきしむ・ふわふわする感じがある
+      </div>
+      <div class="problem-item">
+        <div class="problem-check"></div>
+        羽アリを家の中や周辺で見かけた
+      </div>
+      <div class="problem-item">
+        <div class="problem-check"></div>
+        柱や床板を叩くと空洞音がする
+      </div>
+      <div class="problem-item">
+        <div class="problem-check"></div>
+        木くず・泥状のものが壁際に溜まっている
+      </div>
+      <div class="problem-item">
+        <div class="problem-check"></div>
+        築10年以上でシロアリ対策をしたことがない
+      </div>
+      <div class="problem-item">
+        <div class="problem-check"></div>
+        中古物件を購入・リフォームを検討している
+      </div>
+    </div>
+    <div class="problem-cta-wrap">
+      <a href="tel:0120857166" class="btn-primary">📞 無料で調査を依頼する</a>
+      <p class="problem-cta-note">一つでも当てはまる方はお早めにご相談ください</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REASONS ===== -->
+<section class="reasons">
+  <div class="section-inner">
+    <div style="text-align:center; margin-bottom:12px;">
+      <span class="label-badge">選ばれる理由</span>
+    </div>
+    <h2 class="section-title"><span>シロアリSOS</span>が選ばれる3つの理由</h2>
+    <p class="section-desc">安心・迅速・明確な料金で、全国のお客様から選ばれています。</p>
+    <div class="reasons-grid">
+      <div class="reason-card">
+        <div class="reason-num">REASON 01</div>
+        <div class="reason-icon">🕐</div>
+        <div class="reason-highlight">24時間365日対応</div>
+        <div class="reason-title">深夜・早朝・休日も<br>すぐに対応します</div>
+        <p class="reason-desc">「突然羽アリが大量発生した」「床が抜けそう」などの緊急事態にも即日対応。お電話一本でプロのスタッフがすぐに駆けつけます。</p>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">REASON 02</div>
+        <div class="reason-icon">💰</div>
+        <div class="reason-highlight">明確な料金設定</div>
+        <div class="reason-title">1,280円（税込）〜/㎡<br>追加費用ゼロの安心価格</div>
+        <p class="reason-desc">調査・見積りは完全無料。ご納得いただけない場合は施工しません。料金は事前に明示し、あとから追加費用をいただくことは一切ありません。</p>
+      </div>
+      <div class="reason-card">
+        <div class="reason-num">REASON 03</div>
+        <div class="reason-icon">🗾</div>
+        <div class="reason-highlight">全国ネットワーク</div>
+        <div class="reason-title">日本全国どこでも<br>お伺いします</div>
+        <p class="reason-desc">全国に対応拠点を持つネットワークで、どの地域にお住まいでも迅速に駆けつけることができます。離島・山間部もご相談ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICE ===== -->
+<section class="price">
+  <div class="section-inner">
+    <div style="text-align:center; margin-bottom:12px;">
+      <span class="label-badge">料金案内</span>
+    </div>
+    <h2 class="section-title"><span>明確・安心</span>の料金設定</h2>
+    <p class="section-desc">隠れた費用は一切なし。まずは無料調査・無料見積りから。</p>
+    <div class="price-box">
+      <div class="price-box-head">シロアリ駆除・予防施工料金</div>
+      <div class="price-box-body">
+        <p class="price-main">施工料金（税込）</p>
+        <div class="price-num">1,280<span>円〜/㎡</span></div>
+        <p class="price-note">※ 被害状況・施工範囲により変動します。詳しくは無料見積りにてご確認ください。</p>
+        <div class="price-includes">
+          <div class="price-include-item">無料調査・無料見積り（キャンセル料なし）</div>
+          <div class="price-include-item">施工後の保証書発行</div>
+          <div class="price-include-item">アフターフォロー対応</div>
+          <div class="price-include-item">追加費用・隠れた費用なし</div>
+        </div>
+        <div class="price-free-badge">
+          📋 調査・見積りは完全無料！<br>
+          <span style="font-size:14px; font-weight:400;">断っても費用は一切かかりません</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FLOW ===== -->
+<section class="flow">
+  <div class="section-inner">
+    <div style="text-align:center; margin-bottom:12px;">
+      <span class="label-badge">ご利用の流れ</span>
+    </div>
+    <h2 class="section-title">お申し込みから施工まで<span>最短即日対応</span></h2>
+    <p class="section-desc">お電話一本で、スムーズに対応いたします。</p>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <div class="flow-step-num">1</div>
+        <div class="flow-step-content">
+          <div class="flow-step-title">📞 お電話・お問い合わせ</div>
+          <p class="flow-step-desc">0120-857-166（24時間365日受付）にお電話ください。症状やお困りのことをお聞かせいただくだけでOKです。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-step-num">2</div>
+        <div class="flow-step-content">
+          <div class="flow-step-title">🔍 無料調査・診断</div>
+          <p class="flow-step-desc">専門スタッフがご自宅にお伺いし、床下・柱・土台などを丁寧に調査します。調査費用は一切かかりません。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-step-num">3</div>
+        <div class="flow-step-content">
+          <div class="flow-step-title">📄 お見積り・ご説明</div>
+          <p class="flow-step-desc">調査結果をわかりやすくご説明し、施工内容・料金を明示したお見積りをご提示します。無理な勧誘は一切しません。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-step-num">4</div>
+        <div class="flow-step-content">
+          <div class="flow-step-title">🛠️ 施工</div>
+          <p class="flow-step-desc">ご了承いただいた後、迅速・丁寧に施工します。人体や環境への影響が少ない薬剤を使用し、安心・安全に対応します。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-step-num">5</div>
+        <div class="flow-step-content">
+          <div class="flow-step-title">📋 アフターフォロー</div>
+          <p class="flow-step-desc">施工後も保証書を発行し、万が一の際にも迅速に対応します。施工後のご不安もお気軽にご連絡ください。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VOICE ===== -->
+<section class="voice">
+  <div class="section-inner">
+    <div style="text-align:center; margin-bottom:12px;">
+      <span class="label-badge">お客様の声</span>
+    </div>
+    <h2 class="section-title">全国のお客様から<span>喜びの声</span>をいただいています</h2>
+    <p class="section-desc"></p>
+    <div class="voice-grid">
+      <div class="voice-card">
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">床のきしみが気になって電話したところ、翌日すぐに来てくれました。調査も丁寧で、費用の説明もわかりやすく安心して任せることができました。施工後は床のきしみもなくなり大満足です。</p>
+        <div class="voice-author">東京都 / 50代男性</div>
+      </div>
+      <div class="voice-card">
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">夜に羽アリが大量発生してパニックになりましたが、深夜でも電話が繋がって安心しました。翌朝早くに来ていただき、迅速に対応してくださいました。料金も想像より安く助かりました。</p>
+        <div class="voice-author">大阪府 / 40代女性</div>
+      </div>
+      <div class="voice-card">
+        <div class="voice-stars">★★★★★</div>
+        <p class="voice-text">築20年の実家を相続したのでシロアリ点検をお願いしました。見えない部分まで丁寧に調査してもらい、予防施工もリーズナブルな価格で施工していただけました。対応が誠実で信頼できる業者さんです。</p>
+        <div class="voice-author">愛知県 / 60代男性</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq">
+  <div class="section-inner">
+    <div style="text-align:center; margin-bottom:12px;">
+      <span class="label-badge">よくある質問</span>
+    </div>
+    <h2 class="section-title">お客様から<span>よくいただくご質問</span></h2>
+    <p class="section-desc">ご不明な点はお電話でもお気軽にお問い合わせください。</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <div class="faq-q-icon">Q</div>
+          調査・見積りは本当に無料ですか？
+          <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a" role="region">
+          はい、完全無料です。調査・見積りに費用は一切かかりません。また、見積り後にキャンセルされた場合も費用は発生しません。どうぞお気軽にご依頼ください。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <div class="faq-q-icon">Q</div>
+          電話してから何日で来てもらえますか？
+          <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a" role="region">
+          最短即日での対応が可能です。地域や時間帯によって異なりますが、緊急の場合はお電話いただいた際にご相談ください。迅速に対応できるスタッフを手配いたします。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <div class="faq-q-icon">Q</div>
+          施工中は家を空けないといけませんか？
+          <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a" role="region">
+          基本的にはご在宅いただく必要はありません。ただし、施工完了後の説明のためにいらっしゃることをおすすめします。詳細はご予約の際にお気軽にご相談ください。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <div class="faq-q-icon">Q</div>
+          使用する薬剤は体に害はありませんか？
+          <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a" role="region">
+          人体・ペット・環境への影響が少ない薬剤を使用しています。施工後は換気を行っていただくことで、安心してお過ごしいただけます。ご不安な方はお気軽にご相談ください。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <div class="faq-q-icon">Q</div>
+          マンション・アパートでも対応できますか？
+          <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a" role="region">
+          はい、一戸建て・マンション・アパートなど、様々な建物タイプに対応しています。お住まいの状況をお知らせいただければ、最適な対応方法をご提案いたします。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <div class="faq-q-icon">Q</div>
+          施工後の保証はありますか？
+          <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a" role="region">
+          施工後には保証書を発行いたします。保証内容や期間については施工内容によって異なりますので、見積り時にご確認ください。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final-cta">
+  <div class="section-inner">
+    <h2 class="final-cta-title">
+      シロアリの不安は<em>今すぐ</em>解決！<br>
+      まずは<em>無料調査</em>をご依頼ください
+    </h2>
+    <p class="final-cta-sub">
+      調査・見積り完全無料 ／ 全国対応 ／ 24時間365日受付
+    </p>
+    <div class="final-cta-btns">
+      <a href="tel:0120857166" class="btn-tel">
+        <span class="btn-tel-label">📞 今すぐ無料調査を依頼する</span>
+        <span class="btn-tel-num">0120-857-166</span>
+        <span class="btn-tel-label">24時間365日受付 ／ 通話料無料</span>
+      </a>
+    </div>
+    <p class="final-cta-hours">
+      調査・見積り後のキャンセルも費用なし・無理な営業は一切しません
+    </p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>&copy; 2024 シロアリSOS. All Rights Reserved.</p>
+</footer>
+
+<!-- ===== FLOATING CTA (mobile) ===== -->
+<a href="tel:0120857166" class="floating-cta" aria-label="今すぐ電話する">
+  <div class="floating-cta-label">📞 今すぐ無料調査を依頼する</div>
+  <div class="floating-cta-num">0120-857-166</div>
+</a>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var item = this.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(el) {
+        el.classList.remove('open');
+        el.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        this.setAttribute('aria-expanded', 'true');
+      }
+    });
+    btn.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        this.click();
+      }
+    });
+  });
+
+  // Header scroll shadow
+  var header = document.querySelector('.header');
+  window.addEventListener('scroll', function() {
+    if (window.scrollY > 10) {
+      header.style.boxShadow = '0 4px 16px rgba(0,0,0,0.3)';
+    } else {
+      header.style.boxShadow = '0 2px 8px rgba(0,0,0,0.25)';
+    }
+  });
+</script>
+
+</body>
+</html>
